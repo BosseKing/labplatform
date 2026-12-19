@@ -2,6 +2,8 @@
 
 Plateforme de gestion d'un laboratoire de recherche : membres, projets, publications, salles, enseignement et budget.
 
+Démo en ligne : [labplatform-nomao.vercel.app](https://labplatform-nomao.vercel.app). Un bouton par rôle sur la page de connexion.
+
 Projet personnel, conçu et développé seul. Le laboratoire présenté, « Laboratoire Orion », est fictif, tout comme ses membres et ses publications.
 
 ![Tableau de bord de la direction](docs/screenshots/tableau-de-bord.png)
