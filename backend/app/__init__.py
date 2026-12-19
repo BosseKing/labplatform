@@ -12,7 +12,10 @@ from .utils import ApiError
 def create_app(config_class=Config):
     app = Flask(__name__)
     app.config.from_object(config_class)
-    os.makedirs(app.instance_path, exist_ok=True)
+    try:
+        os.makedirs(app.instance_path, exist_ok=True)
+    except OSError:
+        pass  # système de fichiers en lecture seule (hébergement serverless)
 
     db.init_app(app)
     jwt.init_app(app)
